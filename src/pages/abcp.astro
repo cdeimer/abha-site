@@ -4,6 +4,7 @@ import Features from '~/components/widgets/Features.astro';
 import Features2 from '~/components/widgets/Features2.astro';
 import Hero2 from '~/components/widgets/Hero2.astro';
 import CallToAction from '~/components/widgets/CallToAction.astro';
+import Announcement from '~/components/widgets/Announcement.astro';
 
 const metadata = {
   title: 'AB Community Plan',
@@ -32,6 +33,19 @@ const videos: Item[] = [
 ---
 
 <Layout metadata={metadata}>
+  <CallToAction
+    title="Upcoming update meeting"
+    tagline="December 14th, 2026"
+    subtitle="Please join City of Boston staff for an update on the Allston-Brighton Community Plan. Staff will share updates on the land use and transportation planning components of the plan"
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Attend virtual meeting',
+        icon: 'tabler:brand-zoom',
+        href: 'https://www.bostonplans.org/news-calendar/calendar/2026/12/14/allston-brighton-community-plan-public-meeting-tra',
+      },
+    ]}
+  />
   <Hero2 
     image={{ src: '~/assets/images/walking-around.png', alt: 'Allston-Brighton Housing Collage' }} 
     title='Allston-Brighton Community Plan' 
@@ -63,18 +77,6 @@ const videos: Item[] = [
         title:
           'Park space or other open space development.',
         icon: 'tabler:tree',
-      },
-    ]}
-  />
-  <CallToAction
-    title="Upcoming update meeting"
-    subtitle="Please join City of Boston staff for an update on the Allston-Brighton Community Plan. Staff will share updates on the land use and transportation planning components of the plan"
-    actions={[
-      {
-        variant: 'primary',
-        text: 'Attend virtual meeting',
-        icon: 'tabler:brand-zoom',
-        href: 'https://www.bostonplans.org/news-calendar/calendar/2026/12/14/allston-brighton-community-plan-public-meeting-tra',
       },
     ]}
   />
