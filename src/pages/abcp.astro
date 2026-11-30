@@ -1,0 +1,84 @@
+---
+import Layout from '~/layouts/PageLayout.astro';
+import Features from '~/components/widgets/Features.astro';
+import Features2 from '~/components/widgets/Features2.astro';
+import Hero2 from '~/components/widgets/Hero2.astro';
+import CallToAction from '~/components/widgets/CallToAction.astro';
+import type { Item } from '~/types';
+
+const metadata = {
+  title: 'AB Community Plan',
+};
+
+const videos: Item[] = [
+  {
+    title: "Zoning 101",
+    description: 'Nikhil Dasgupta - November 9th, 2026',
+    link: 'https://www.instagram.com/reel/Dfhmpf_hlwT/',
+    icon: 'tabler:brand-instagram',
+  },
+  {
+    title: "How zoning effects your favorite small businesses",
+    description: 'Nikhil Dasgupta - November 17th, 2026',
+    link: 'https://www.instagram.com/reel/Df2Q-wSh-gq/',
+    icon: 'tabler:brand-instagram',
+  },
+  {
+    title: "How luxury apartments are helping the housing crisis",
+    description: 'Nikhil Dasgupta - November 24th, 2026',
+    link: 'https://www.instagram.com/reel/DgIR8LEhe-8/',
+    icon: 'tabler:brand-instagram',
+  },
+];
+---
+
+<Layout metadata={metadata}>
+  <CallToAction
+    title="Upcoming update meeting"
+    tagline="December 14th, 2026"
+    subtitle="Please join City of Boston staff for an update on the Allston-Brighton Community Plan. Staff will share updates on the land use and transportation planning components of the plan"
+    actions={[
+      {
+        variant: 'primary',
+        text: 'Attend virtual meeting',
+        icon: 'tabler:brand-zoom',
+        href: 'https://www.bostonplans.org/news-calendar/calendar/2026/12/14/allston-brighton-community-plan-public-meeting-tra',
+      },
+    ]}
+  />
+  <Hero2 
+    image={{ src: '~/assets/images/walking-around.png', alt: 'Allston-Brighton Housing Collage' }} 
+    title='Allston-Brighton Community Plan' 
+    subtitle='The Allston-Brighton Community Plan (ABCP) is a planning process that will develop a shared vision for future change in close collaboration with the Allston-Brighton community. To realize this vision, the Plan will include strategies and recommendations for City staff, private businesses, nonprofit organizations, and more.'
+    actions={[
+      { variant: 'primary', text: 'Learn more', href: 'https://www.bostonplans.org/planning-zoning/planning-initiatives/allston-brighton-community-plan', icon: 'tabler:square-rounded-arrow-right' },
+    ]}
+    />
+  <Features
+    id="guiding"
+    title='These strategies and recommendations will guide:'
+    items={[
+      {
+        title:
+          'Where and how developers build new housing or other public amenities.',
+        icon: 'tabler:home',
+      },
+      {
+        title:
+          'The type, appearance, and density of new buildings in certain areas.',
+        icon: 'tabler:building-skyscraper',
+      },
+      {
+        title:
+          'How people move around the community.',
+        icon: 'tabler:bus',
+      },
+      {
+        title:
+          'Park space or other open space development.',
+        icon: 'tabler:tree',
+      },
+    ]}
+  />
+  <Features2 title="Helpful Videos" items={videos} />
+</Layout>
