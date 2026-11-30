@@ -17,7 +17,7 @@ const { metadata } = Astro.props;
 
 <Layout metadata={metadata}>
   <slot name="announcement">
-    <Announcement />
+    <Announcement badge='Allston-Brighton Community Plan' text='Upcoming virtual meeting for the ABCP, December 14th 2026!' showStars={false} href='https://www.bostonplans.org/news-calendar/calendar/2026/12/14/allston-brighton-community-plan-public-meeting-tra'/>
   </slot>
   <slot name="header">
     <Header {...headerData} isSticky showToggleTheme />
