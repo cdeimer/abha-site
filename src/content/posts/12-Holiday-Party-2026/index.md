@@ -1,5 +1,5 @@
 ---
-title: 'ABHA Holiday Party'
+title: 'ABHA 2026 Holiday Party'
 description: 'We celebrated with pizza and bowling at American Flatbread in Brighton! Thanks for another great year!'
 author: 'ABHA Organizing Team'
 date_created: 2026-12-29
@@ -13,7 +13,7 @@ tags:
 
 ### Neighbors,
 
-Thank you for celebrating another excellent year of advocacy last night. We accomplished so much together and we truly mean together. Countless nights at community meetings, hours writing letters of support, weekends talking to neighbors. We couldn’t ask for better neighbors.
+Thank you for celebrating another excellent year of advocacy at our holiday party. We accomplished so much together and we truly mean together. Countless nights at community meetings, hours writing letters of support, weekends talking to neighbors. We couldn’t ask for better a better community.
 
 ![2 ABHA members engaging in conversation](./convo.jpg)
 
